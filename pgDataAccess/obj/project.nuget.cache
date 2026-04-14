@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "DK4YUCmtGa4=",
+  "dgSpecHash": "Ece3peX8w3Q=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Admin\\Desktop\\exam_20260411-main\\pgDataAccess\\pgDataAccess.csproj",
+  "projectFilePath": "C:\\Users\\Admin\\Desktop\\kochetov obuv\\pgDataAccess\\pgDataAccess.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Admin\\.nuget\\packages\\microsoft.entityframeworkcore\\9.0.1\\microsoft.entityframeworkcore.9.0.1.nupkg.sha512",
     "C:\\Users\\Admin\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\9.0.1\\microsoft.entityframeworkcore.abstractions.9.0.1.nupkg.sha512",

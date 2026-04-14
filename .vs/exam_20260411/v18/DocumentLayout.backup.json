@@ -1,41 +1,49 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\exam_20260411-main\\",
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\kochetov obuv\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|c:\\users\\admin\\desktop\\exam_20260411-main\\wpfapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|c:\\users\\admin\\desktop\\kochetov obuv\\wpfapp\\editproductwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\editproductwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|c:\\users\\admin\\desktop\\exam_20260411-main\\wpfapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|c:\\users\\admin\\desktop\\kochetov obuv\\wpfapp\\editproductwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\editproductwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|c:\\users\\admin\\desktop\\kochetov obuv\\wpfapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|c:\\users\\admin\\desktop\\exam_20260411-main\\wpfapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|c:\\users\\admin\\desktop\\kochetov obuv\\wpfapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|c:\\users\\admin\\desktop\\exam_20260411-main\\pgdataaccess\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|solutionrelative:pgdataaccess\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|c:\\users\\admin\\desktop\\exam_20260411-main\\pgdataaccess\\pgdataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|solutionrelative:pgdataaccess\\pgdataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|c:\\users\\admin\\desktop\\exam_20260411-main\\pgdataaccess\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|solutionrelative:pgdataaccess\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|c:\\users\\admin\\desktop\\exam_20260411-main\\wpfapp\\wpfapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|c:\\users\\admin\\desktop\\kochetov obuv\\wpfapp\\wpfapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\wpfapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|c:\\users\\admin\\desktop\\exam_20260411-main\\wpfapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|c:\\users\\admin\\desktop\\kochetov obuv\\wpfapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|c:\\users\\admin\\desktop\\kochetov obuv\\wpfapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|c:\\users\\admin\\desktop\\exam_20260411-main\\pgdataaccess\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|c:\\users\\admin\\desktop\\kochetov obuv\\pgdataaccess\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|solutionrelative:pgdataaccess\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|c:\\users\\admin\\desktop\\kochetov obuv\\pgdataaccess\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|solutionrelative:pgdataaccess\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|c:\\users\\admin\\desktop\\kochetov obuv\\pgdataaccess\\pgdataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|solutionrelative:pgdataaccess\\pgdataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|c:\\users\\admin\\desktop\\kochetov obuv\\pgdataaccess\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|solutionrelative:pgdataaccess\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -46,85 +54,94 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 1,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "App.xaml",
-              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\exam_20260411-main\\WpfApp\\App.xaml",
-              "RelativeDocumentMoniker": "WpfApp\\App.xaml",
-              "ToolTip": "C:\\Users\\Admin\\Desktop\\exam_20260411-main\\WpfApp\\App.xaml",
-              "RelativeToolTip": "WpfApp\\App.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-14T10:30:31.524Z",
+              "DocumentIndex": 0,
+              "Title": "EditProductWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\kochetov obuv\\WpfApp\\EditProductWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp\\EditProductWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\kochetov obuv\\WpfApp\\EditProductWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp\\EditProductWindow.xaml.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAuwEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:25:58.596Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "App.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\exam_20260411-main\\WpfApp\\App.xaml.cs",
-              "RelativeDocumentMoniker": "WpfApp\\App.xaml.cs",
-              "ToolTip": "C:\\Users\\Admin\\Desktop\\exam_20260411-main\\WpfApp\\App.xaml.cs",
-              "RelativeToolTip": "WpfApp\\App.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-14T10:30:14.83Z"
+              "DocumentIndex": 1,
+              "Title": "EditProductWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\kochetov obuv\\WpfApp\\EditProductWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp\\EditProductWindow.xaml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\kochetov obuv\\WpfApp\\EditProductWindow.xaml",
+              "RelativeToolTip": "WpfApp\\EditProductWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-14T12:25:30.503Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 6,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\kochetov obuv\\WpfApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\kochetov obuv\\WpfApp\\App.xaml.cs",
+              "RelativeToolTip": "WpfApp\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T10:30:14.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\exam_20260411-main\\WpfApp\\MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\kochetov obuv\\WpfApp\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "WpfApp\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\Admin\\Desktop\\exam_20260411-main\\WpfApp\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\kochetov obuv\\WpfApp\\MainWindow.xaml.cs",
               "RelativeToolTip": "WpfApp\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAuwD4AAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAcwJUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-14T10:13:33.383Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\exam_20260411-main\\WpfApp\\MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\kochetov obuv\\WpfApp\\MainWindow.xaml",
               "RelativeDocumentMoniker": "WpfApp\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\Admin\\Desktop\\exam_20260411-main\\WpfApp\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\kochetov obuv\\WpfApp\\MainWindow.xaml",
               "RelativeToolTip": "WpfApp\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-14T11:11:12.966Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\exam_20260411-main\\pgDataAccess\\Models\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "pgDataAccess\\Models\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\Admin\\Desktop\\exam_20260411-main\\pgDataAccess\\Models\\AppDbContext.cs",
-              "RelativeToolTip": "pgDataAccess\\Models\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-14T10:12:05.436Z",
+              "WhenOpened": "2026-04-14T12:05:33.456Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\kochetov obuv\\pgDataAccess\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "pgDataAccess\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\kochetov obuv\\pgDataAccess\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "pgDataAccess\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T10:12:05.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "User.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\exam_20260411-main\\pgDataAccess\\Models\\User.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\kochetov obuv\\pgDataAccess\\Models\\User.cs",
               "RelativeDocumentMoniker": "pgDataAccess\\Models\\User.cs",
-              "ToolTip": "C:\\Users\\Admin\\Desktop\\exam_20260411-main\\pgDataAccess\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\kochetov obuv\\pgDataAccess\\Models\\User.cs",
               "RelativeToolTip": "pgDataAccess\\Models\\User.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -132,37 +149,49 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "Product.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\exam_20260411-main\\pgDataAccess\\Models\\Product.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\kochetov obuv\\pgDataAccess\\Models\\Product.cs",
               "RelativeDocumentMoniker": "pgDataAccess\\Models\\Product.cs",
-              "ToolTip": "C:\\Users\\Admin\\Desktop\\exam_20260411-main\\pgDataAccess\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\kochetov obuv\\pgDataAccess\\Models\\Product.cs",
               "RelativeToolTip": "pgDataAccess\\Models\\Product.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAuwDUAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-14T10:09:52.983Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 4,
               "Title": "WpfApp.csproj",
-              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\exam_20260411-main\\WpfApp\\WpfApp.csproj",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\kochetov obuv\\WpfApp\\WpfApp.csproj",
               "RelativeDocumentMoniker": "WpfApp\\WpfApp.csproj",
-              "ToolTip": "C:\\Users\\Admin\\Desktop\\exam_20260411-main\\WpfApp\\WpfApp.csproj",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\kochetov obuv\\WpfApp\\WpfApp.csproj",
               "RelativeToolTip": "WpfApp\\WpfApp.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-04-14T10:08:48.461Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\kochetov obuv\\WpfApp\\App.xaml",
+              "RelativeDocumentMoniker": "WpfApp\\App.xaml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\kochetov obuv\\WpfApp\\App.xaml",
+              "RelativeToolTip": "WpfApp\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-14T10:30:31.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "pgDataAccess.csproj",
-              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\exam_20260411-main\\pgDataAccess\\pgDataAccess.csproj",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\kochetov obuv\\pgDataAccess\\pgDataAccess.csproj",
               "RelativeDocumentMoniker": "pgDataAccess\\pgDataAccess.csproj",
-              "ToolTip": "C:\\Users\\Admin\\Desktop\\exam_20260411-main\\pgDataAccess\\pgDataAccess.csproj",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\kochetov obuv\\pgDataAccess\\pgDataAccess.csproj",
               "RelativeToolTip": "pgDataAccess\\pgDataAccess.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",

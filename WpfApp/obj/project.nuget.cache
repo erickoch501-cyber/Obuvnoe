@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "g46gZk/HnGM=",
+  "dgSpecHash": "BEp4ycrXmlI=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Admin\\Desktop\\exam_20260411-main\\WpfApp\\WpfApp.csproj",
+  "projectFilePath": "C:\\Users\\Admin\\Desktop\\kochetov obuv\\WpfApp\\WpfApp.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Admin\\.nuget\\packages\\microsoft.entityframeworkcore\\9.0.1\\microsoft.entityframeworkcore.9.0.1.nupkg.sha512",
     "C:\\Users\\Admin\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\9.0.1\\microsoft.entityframeworkcore.abstractions.9.0.1.nupkg.sha512",
